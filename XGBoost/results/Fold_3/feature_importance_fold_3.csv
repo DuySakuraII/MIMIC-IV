@@ -1,0 +1,283 @@
+feature,importance
+numeric__sapsii_first,0.053565584
+numeric__pao2_trend,0.02112863
+numeric__sepsis_last,0.020499391
+numeric__stroke_first,0.018024981
+numeric__lods_first,0.01764405
+numeric__duration_first,0.017061124
+numeric__lactatebg_min,0.014411764
+numeric__pneumonia_first,0.013382543
+numeric__lactatebg_mean,0.013124
+numeric__aniongap_last,0.012119665
+numeric__lactatebg_last,0.01155488
+numeric__paco2_count,0.011218176
+numeric__lactatebg_first,0.010077832
+numeric__alp_max,0.009837214
+numeric__resp_rate_count,0.009421805
+numeric__liver_cirrhosis_max,0.009003602
+numeric__ph_last,0.008755225
+numeric__pao2_first,0.008149493
+numeric__gcs_eyes_first,0.007948064
+numeric__pt_max,0.0078092553
+categorical__race_OTHER,0.007561098
+numeric__hematocrit_count,0.0074129733
+numeric__pao2_max,0.0073317965
+numeric__lymphocytes_abs_mean,0.0072101355
+numeric__sodium_count,0.007200652
+numeric__weight_min_max,0.007138518
+numeric__aki_last,0.007134715
+numeric__bicarbonate_count,0.0070842514
+numeric__alt_mean,0.0070414585
+numeric__age,0.0069675394
+numeric__weight_max_first,0.006962858
+numeric__pt_last,0.00674088
+numeric__troponin_t_last,0.0066418857
+numeric__ld_ldh_first,0.0066025667
+numeric__alp_trend,0.006541903
+numeric__ast_min,0.0065099844
+numeric__ast_trend,0.0064188265
+numeric__nrbc_max,0.006294552
+numeric__platelet_first,0.0061094053
+numeric__urineoutput_first,0.006043128
+numeric__ck_mb_trend,0.0059979334
+numeric__bun_min,0.005752471
+numeric__sodium_max,0.005649332
+numeric__weight_first,0.005528601
+numeric__albumin_mean,0.0055030277
+numeric__glucose_mean,0.00539257
+numeric__heart_rate_last,0.005311292
+numeric__ld_ldh_mean,0.005303043
+numeric__bun_mean,0.0052897464
+categorical__race_UNKNOWN,0.00528645
+numeric__lactatebg_trend,0.005283105
+numeric__ph_mean,0.005255964
+numeric__anemia_first,0.0049259025
+numeric__ventricular_arrhythmia_first,0.004924028
+numeric__resp_rate_mean,0.0047611594
+numeric__ld_ldh_min,0.0047576167
+numeric__hemoglobin_std,0.0046622944
+numeric__fibrinogen_first,0.004648273
+numeric__bicarbonate_first,0.004644354
+numeric__lymphocytes_abs_first,0.00461472
+numeric__ptt_min,0.0046027717
+numeric__resp_rate_first,0.0045431694
+numeric__glucose_std,0.00451411
+numeric__sodium_mean,0.004447523
+numeric__bun_last,0.00443883
+numeric__wbc_trend,0.0043900623
+numeric__calcium_count,0.004378258
+numeric__alp_mean,0.0042889044
+numeric__bmi_first,0.0042848927
+numeric__hematocrit_std,0.004273338
+numeric__inr_last,0.004253174
+numeric__temperature_first,0.004232222
+numeric__sodium_std,0.0041813613
+numeric__ck_mb_count,0.0041265734
+numeric__neutrophils_abs_min,0.004113865
+categorical__race_BLACK/CARIBBEAN ISLAND,0.0040944065
+numeric__fibrinogen_last,0.0040908293
+numeric__eosinophils_abs_mean,0.0040747286
+numeric__potassium_std,0.0040703835
+numeric__creatinine_trend,0.004034346
+numeric__spo2_mean,0.004031284
+numeric__aniongap_mean,0.004030446
+numeric__aniongap_min,0.00402763
+numeric__ast_last,0.0040203133
+numeric__gcs_motor_first,0.004012704
+numeric__wbc_std,0.003998589
+numeric__pao2fio2ratio_max,0.003921909
+numeric__wbc_min,0.0039088363
+numeric__ck_mb_lab_std,0.0038537604
+numeric__glucose_max,0.00384582
+numeric__platelet_min,0.0037717128
+numeric__bilirubin_total_std,0.0037436082
+numeric__ptt_mean,0.003742678
+numeric__platelet_last,0.0037334822
+numeric__ptt_max,0.0037323148
+numeric__temperature_count,0.0037151237
+numeric__paco2_mean,0.0036752122
+numeric__totalco2_trend,0.0036691332
+numeric__pao2_std,0.003651452
+numeric__troponin_t_trend,0.0036397767
+numeric__spo2_min,0.0036355727
+numeric__wbc_last,0.0036089644
+numeric__bun_trend,0.0035970835
+numeric__fibrinogen_std,0.0035430407
+numeric__chloride_max,0.0034976697
+numeric__weight_admit_mean,0.003491015
+numeric__heart_rate_max,0.0034885022
+numeric__bun_count,0.0034879763
+numeric__paco2_min,0.0034726427
+numeric__potassium_max,0.0034600499
+numeric__alp_min,0.0034599435
+numeric__rbc_max,0.0034514617
+numeric__creatinine_mean,0.0034433855
+numeric__magnesium_min,0.0034427135
+numeric__chloride_count,0.0034249225
+numeric__calcium_min,0.0034094802
+numeric__sodium_last,0.0033769489
+numeric__sodium_trend,0.0033610463
+numeric__gcs_verbal_last,0.0033399952
+numeric__albumin_max,0.0033152273
+numeric__spo2_count,0.0033018503
+numeric__glucose_last,0.0033002626
+numeric__resp_rate_last,0.0032964875
+numeric__lymphocytes_abs_max,0.00325981
+numeric__rbc_mean,0.003256917
+numeric__heart_rate_first,0.0032524585
+numeric__temperature_mean,0.003251539
+numeric__paco2_std,0.0032460873
+numeric__baseexcess_last,0.0032398365
+numeric__rbc_trend,0.003230619
+numeric__ptt_std,0.0032290504
+numeric__calcium_first,0.0031980535
+numeric__alt_max,0.0031778265
+numeric__magnesium_mean,0.003177641
+numeric__pao2fio2ratio_last,0.0031645913
+numeric__ph_max,0.0031639966
+numeric__rbc_std,0.0031613088
+numeric__sofa_max,0.0031525649
+numeric__creatinine_first,0.0031486298
+numeric__neutrophils_abs_first,0.0031290986
+numeric__heart_rate_mean,0.003110336
+numeric__glucose_trend,0.003109144
+numeric__alt_first,0.0030993207
+numeric__magnesium_std,0.0030936287
+numeric__baseexcess_mean,0.0030773974
+numeric__ptt_last,0.0030746819
+numeric__hematocrit_min,0.0030715603
+numeric__aniongap_trend,0.0030662697
+numeric__wbc_mean,0.003019158
+numeric__bicarbonate_min,0.0030166523
+numeric__lactatebg_max,0.0029915322
+numeric__heart_rate_std,0.002989902
+numeric__magnesium_trend,0.0029831629
+numeric__temperature_max,0.002977832
+numeric__hemoglobin_first,0.002957242
+numeric__platelet_std,0.0029150792
+numeric__pao2fio2ratio_std,0.0029150597
+categorical__race_BLACK/AFRICAN AMERICAN,0.002898876
+numeric__ast_mean,0.0028465416
+numeric__bilirubin_total_first,0.0028389043
+numeric__gcs_min_first,0.0028224695
+numeric__pao2_count,0.0028026279
+numeric__spo2_std,0.0028007475
+numeric__creatinine_std,0.0027607232
+numeric__resp_rate_min,0.0027457676
+numeric__chloride_std,0.002737262
+categorical__race_WHITE,0.0027340648
+numeric__hematocrit_max,0.0027330853
+numeric__pao2fio2ratio_trend,0.0026891034
+numeric__ck_mb_lab_mean,0.0026485645
+numeric__hematocrit_first,0.0026379284
+numeric__resp_rate_std,0.0026296722
+numeric__temperature_last,0.0025754776
+numeric__baseexcess_max,0.002536404
+numeric__ph_trend,0.0025046603
+numeric__alt_last,0.0024767462
+numeric__inr_mean,0.002433713
+numeric__alp_first,0.0024251677
+numeric__bicarbonate_last,0.0024070633
+numeric__calcium_std,0.0024007885
+numeric__platelet_count,0.0023654737
+numeric__chloride_last,0.002357805
+numeric__heart_rate_count,0.0023419787
+numeric__alp_std,0.0023216151
+numeric__ptt_trend,0.0023127238
+numeric__height_max,0.002299507
+numeric__ph_count,0.0022945793
+numeric__resp_rate_max,0.00226381
+numeric__pao2fio2ratio_first,0.0022547808
+numeric__ck_cpk_last,0.0022329064
+numeric__glucose_min,0.0022256265
+numeric__baseexcess_trend,0.002210348
+numeric__bicarbonate_mean,0.0021673862
+numeric__ast_max,0.0021543247
+numeric__potassium_mean,0.0021500178
+numeric__bun_std,0.0021402796
+numeric__platelet_mean,0.0021391655
+numeric__pao2_mean,0.0021261522
+numeric__alt_min,0.0020789455
+numeric__bilirubin_total_mean,0.0019998434
+numeric__nrbc_std,0.0019601425
+numeric__lymphocytes_abs_min,0.0018256679
+numeric__troponin_t_min,0.0017160365
+numeric__troponin_t_first,0.0016319582
+numeric__platelet_trend,0.001562329
+numeric__bilirubin_total_min,0.00149142
+numeric__alt_trend,0.0014650979
+numeric__glucose_count,0.00037166444
+categorical__race_HISPANIC/LATINO - CUBAN,0.0
+categorical__race_HISPANIC/LATINO - DOMINICAN,0.0
+numeric__weight_max_min,0.0
+categorical__race_HISPANIC/LATINO - GUATEMALAN,0.0
+numeric__weight_mean,0.0
+categorical__race_HISPANIC/LATINO - HONDURAN,0.0
+categorical__race_HISPANIC/LATINO - MEXICAN,0.0
+categorical__race_HISPANIC/LATINO - PUERTO RICAN,0.0
+categorical__race_ASIAN - ASIAN INDIAN,0.0
+categorical__race_HISPANIC/LATINO - SALVADORAN,0.0
+categorical__race_MULTIPLE RACE/ETHNICITY,0.0
+numeric__stroke_min,0.0
+numeric__stroke_mean,0.0
+numeric__stroke_max,0.0
+numeric__stroke_last,0.0
+categorical__race_NATIVE HAWAIIAN OR OTHER PACIFIC ISLANDER,0.0
+numeric__nrbc_count,0.0
+numeric__urineoutput_last,0.0
+numeric__weight_max,0.0
+categorical__race_BLACK/CAPE VERDEAN,0.0
+numeric__weight_last,0.0
+categorical__race_ASIAN - CHINESE,0.0
+categorical__race_ASIAN - KOREAN,0.0
+numeric__weight_max_mean,0.0
+categorical__race_ASIAN - SOUTH EAST ASIAN,0.0
+categorical__race_BLACK/AFRICAN,0.0
+categorical__race_HISPANIC OR LATINO,0.0
+numeric__urineoutput_max,0.0
+categorical__race_HISPANIC/LATINO - CENTRAL AMERICAN,0.0
+numeric__ventricular_arrhythmia_min,0.0
+categorical__race_HISPANIC/LATINO - COLUMBIAN,0.0
+numeric__urineoutput_min,0.0
+numeric__urineoutput_mean,0.0
+categorical__race_PORTUGUESE,0.0
+categorical__race_PATIENT DECLINED TO ANSWER,0.0
+categorical__race_UNABLE TO OBTAIN,0.0
+categorical__race_SOUTH AMERICAN,0.0
+numeric__gcs_eyes_last,0.0
+numeric__anemia_min,0.0
+numeric__gcs_motor_min,0.0
+numeric__gcs_motor_max,0.0
+numeric__gcs_min_max,0.0
+numeric__gcs_eyes_min,0.0
+numeric__gcs_eyes_mean,0.0
+numeric__gcs_eyes_max,0.0
+numeric__bmi_max,0.0
+numeric__duration_last,0.0
+numeric__bmi_mean,0.0
+numeric__bmi_min,0.0
+numeric__bmi_std,0.0
+numeric__duration_min,0.0
+numeric__duration_mean,0.0
+numeric__duration_max,0.0
+numeric__pneumonia_last,0.0
+numeric__anemia_mean,0.0
+numeric__gcs_verbal_max,0.0
+categorical__race_ASIAN,0.0
+numeric__lods_min,0.0
+categorical__race_WHITE - BRAZILIAN,0.0
+categorical__race_WHITE - EASTERN EUROPEAN,0.0
+categorical__race_WHITE - OTHER EUROPEAN,0.0
+categorical__race_WHITE - RUSSIAN,0.0
+numeric__aki_max,0.0
+numeric__aki_mean,0.0
+numeric__aki_min,0.0
+numeric__sepsis_mean,0.0
+numeric__sepsis_max,0.0
+numeric__lods_mean,0.0
+numeric__sapsii_min,0.0
+numeric__sapsii_mean,0.0
+numeric__sapsii_max,0.0
+numeric__sapsii_last,0.0
+numeric__lods_last,0.0
+categorical__race_AMERICAN INDIAN/ALASKA NATIVE,0.0

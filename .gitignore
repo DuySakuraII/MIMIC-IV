@@ -219,5 +219,10 @@ __marimo__/
 
 *.json
 *.pkl
-
-*/results/*
+*.pt
+*.npz
+*.cbm
+*.sav
+*.pth
+*.ckpt
+catboost_info/

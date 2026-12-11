@@ -1,0 +1,12 @@
+model,mean_auroc,mean_accuracy,auroc_95%_ci
+GATE,0.8472,0.819,[0.8385 - 0.8559]
+FT-Transformer,0.8588,0.8352,[0.8504 - 0.8672]
+NODE,0.8816,0.8487,[0.8691 - 0.8941]
+TabNet,0.8129,0.8172,[0.8014 - 0.8245]
+Logistic Regression,0.8678,0.8429,[0.8579 - 0.8776]
+XGBoost,0.8676,0.8398,[0.852 - 0.8831]
+CatBoost,0.8824,0.8495,[0.8727 - 0.8922]
+GEMBAF with Contrastive Loss,0.8838,0.8491,[0.8708 - 0.8969]
+GEMBAF without Contrastive Loss,0.8832,0.8494,[0.8695 - 0.8969]
+GRU,0.8422,0.8348,[0.8295 - 0.855]
+Transformer,0.8476,0.8356,[0.8345 - 0.8608]

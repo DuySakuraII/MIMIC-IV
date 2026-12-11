@@ -1,0 +1,7 @@
+numpy==1.26.4
+pandas==2.2.3
+scikit-learn==1.6.1
+torch==2.5.1
+pytorch-lightning==2.4.0
+torchmetrics==1.5.2
+pytorch-tabular==1.1.1

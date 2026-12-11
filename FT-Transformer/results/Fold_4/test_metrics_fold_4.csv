@@ -1,0 +1,2 @@
+outer_fold,test_auc,test_accuracy,test_balanced_accuracy,test_recall,test_precision,test_specificity,test_f1_score,threshold,tn,fp,fn,tp,train_samples,test_samples,train_positive,test_positive,number_of_features,number_of_selected_features,training_epochs
+4,0.8636638309049702,0.8437806072477962,0.6653990185116342,0.3556581986143187,0.7938144329896907,0.9751398384089497,0.49122807017543857,0.4623066533266634,1569,40,279,154,8169,2042,1730,433,250,250,100

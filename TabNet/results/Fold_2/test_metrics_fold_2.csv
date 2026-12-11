@@ -1,0 +1,2 @@
+outer_fold,test_auc,test_accuracy,test_balanced_accuracy,test_recall,test_precision,test_specificity,test_f1,test_tn,test_fp,test_fn,test_tp,test_threshold
+2,0.8031688520818956,0.806562193927522,0.6292026109960892,0.32175925925925924,0.5767634854771784,0.9366459627329192,0.413075780089153,1508,102,293,139,0.4628059029514758
